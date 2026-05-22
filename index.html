@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    
+    <!-- Навигация поверх картинки офиса -->
+    <header class="header-overlay">
+      <nav class="nav-buttons">
+        <a href="#about" class="nav-btn">About Us</a>
+        <a href="#contacts" class="nav-btn">Contacts</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <img src="images/moon.jpg" alt="Moon" class="theme-icon" id="themeIcon">
+      </button>
+    </header>
+
+    <!-- Фоновое изображение офиса -->
+    <section class="hero">
+      <img src="images/office.jpg" alt="Office" class="hero-image">
+    </section>
+
+    <!-- Блок с информацией (перекрывает офис) -->
+    <section class="info-card" id="about">
+      <h1 class="info-title">What is it?</h1>
+      <p class="info-text">This is my first website built with HTML, CSS and JS.</p>
+      <img src="images/city.jpg" alt="City" class="city-image">
+    </section>
+
+    <!-- Секция контактов (для навигации) -->
+    <section id="contacts" class="contacts-section">
+      <h2>Contacts</h2>
+      <p>Email: hello@example.com</p>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
